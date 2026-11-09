@@ -661,7 +661,7 @@ function spatiu(key: SpaceKey, ...images: StaticImageData[]): ProjectSpaceData {
 }
 
 export const PROJECTS: Project[] = [
-  /* Strada Moscovei — selecția clientului pentru site (folderul „Str. Moscovei
+  /* Bulevardul Moscovei (fost „Strada", redenumit 2026-11-09 la cererea clientului) — selecția clientului pentru site (folderul „Str. Moscovei
      Site", 2026-10-30): 39 de fișiere, unul dublură („DSC_5313 (1)"), deci 38
      de cadre, toate păstrate. Clientul a mai urcat poze după prima descărcare
      (19 → 39), de aceea proiectul a fost refăcut în aceeași zi. Ordinea e cea

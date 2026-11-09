@@ -146,7 +146,7 @@ export const contentRu: ContentDict = {
   "process.09.title": "Гарантия",
 
   "project.str-moscovei.blurb": "Чёрная кухня с островом и столом из белого камня под кольцевой люстрой, открытая в ТВ-зону.",
-  "project.str-moscovei.title": "Улица Московей",
+  "project.str-moscovei.title": "Бульвар Московей",
   "project.bd-stefan-cel-mare.blurb": "Белая кухня с чёрной встроенной техникой и дубовой витриной с подсветкой, открытая в гостиную.",
   "project.bd-stefan-cel-mare.title": "Бульвар Штефан чел Маре",
   "project.str-bucovina.blurb": "Белая кухня с чёрным островом и столешницей, рядом витрина из дымчатого стекла со встроенной подсветкой.",
