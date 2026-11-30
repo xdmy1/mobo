@@ -190,6 +190,24 @@ import mrBucatarie02 from "@/assets/proiecte/str-moara-rosie/bucatarie-02.jpg";
 import mrBucatarie03 from "@/assets/proiecte/str-moara-rosie/bucatarie-03.jpg";
 import mrBucatarie04 from "@/assets/proiecte/str-moara-rosie/bucatarie-04.jpg";
 import mrBucatarie05 from "@/assets/proiecte/str-moara-rosie/bucatarie-05.jpg";
+import mcbBucatarie01 from "@/assets/proiecte/bd-mircea-cel-batran/bucatarie-01.jpg";
+import mcbBucatarie02 from "@/assets/proiecte/bd-mircea-cel-batran/bucatarie-02.jpg";
+import mcbBucatarie03 from "@/assets/proiecte/bd-mircea-cel-batran/bucatarie-03.jpg";
+import mcbBucatarie04 from "@/assets/proiecte/bd-mircea-cel-batran/bucatarie-04.jpg";
+import mcbBucatarie05 from "@/assets/proiecte/bd-mircea-cel-batran/bucatarie-05.jpg";
+import mcbBucatarie06 from "@/assets/proiecte/bd-mircea-cel-batran/bucatarie-06.jpg";
+import mcbBucatarie07 from "@/assets/proiecte/bd-mircea-cel-batran/bucatarie-07.jpg";
+import staBucatarie01 from "@/assets/proiecte/stauceni/bucatarie-01.jpg";
+import staBucatarie02 from "@/assets/proiecte/stauceni/bucatarie-02.jpg";
+import staBucatarie03 from "@/assets/proiecte/stauceni/bucatarie-03.jpg";
+import staBucatarie04 from "@/assets/proiecte/stauceni/bucatarie-04.jpg";
+import staBucatarie05 from "@/assets/proiecte/stauceni/bucatarie-05.jpg";
+import staBucatarie06 from "@/assets/proiecte/stauceni/bucatarie-06.jpg";
+import staBucatarie07 from "@/assets/proiecte/stauceni/bucatarie-07.jpg";
+import staBucatarie08 from "@/assets/proiecte/stauceni/bucatarie-08.jpg";
+import staBucatarie09 from "@/assets/proiecte/stauceni/bucatarie-09.jpg";
+import staBucatarie10 from "@/assets/proiecte/stauceni/bucatarie-10.jpg";
+import staBucatarie11 from "@/assets/proiecte/stauceni/bucatarie-11.jpg";
 import moscBucatarie01 from "@/assets/proiecte/str-moscovei/bucatarie-01.jpg";
 import moscBucatarie02 from "@/assets/proiecte/str-moscovei/bucatarie-02.jpg";
 import moscBucatarie03 from "@/assets/proiecte/str-moscovei/bucatarie-03.jpg";
@@ -661,6 +679,54 @@ function spatiu(key: SpaceKey, ...images: StaticImageData[]): ProjectSpaceData {
 }
 
 export const PROJECTS: Project[] = [
+  /* Bulevardul Mircea cel Bătrân — selecția clientului pentru site (folderul
+     „Mircea cel Batran", primit 2026-11-30): 7 cadre, toate păstrate. Doar
+     bucătăria: fronturi bej mate în L, perete și blat cu model de marmură,
+     coloane antracit cu frigiderul, cuptorul și o vitrină luminată. Cadrele din
+     același unghi (spre chiuvetă: 5583, 5584, 5577) nu stau una lângă alta.
+     Coperta e un cadru vertical nativ, DSC_5558 (vederea de ansamblu), ca la
+     Ialoveni: cardul taie la 3:4 și un cadru landscape ar ieși mărit. Ședința
+     completă (44 de cadre) e în galeria privată. */
+  {
+    slug: "bd-mircea-cel-batran",
+    photoCount: 7,
+    href: "/proiecte/bd-mircea-cel-batran",
+    cover: mcbBucatarie01,
+    spaces: [
+      spatiu("bucatarie", mcbBucatarie01, mcbBucatarie02, mcbBucatarie03, mcbBucatarie04, mcbBucatarie05, mcbBucatarie06, mcbBucatarie07),
+    ],
+  },
+  /* Stăuceni — selecția clientului pentru site (folderul „Stauceni", primit
+     2026-11-30): 11 cadre, toate păstrate. Doar bucătăria: fronturi verde-salvie,
+     dulapuri din lemn închis, perete cu model de marmură, plită pe gaz și o
+     vitrină înaltă din sticlă pentru pahare. Cadrele din același unghi nu stau
+     una lângă alta: ansamblul de la intrare (5592, 5591), colțul cu plita
+     (5607, 5606) și plita văzută din față sau din lateral (5614, 5616) sunt
+     despărțite de alte unghiuri. Coperta e cadru vertical nativ, DSC_5624
+     (coloana din lemn cu cuptorul și bucătăria în fundal). Ședința completă
+     (72 de cadre) e în galeria privată. */
+  {
+    slug: "stauceni",
+    photoCount: 11,
+    href: "/proiecte/stauceni",
+    cover: staBucatarie01,
+    spaces: [
+      spatiu(
+        "bucatarie",
+        staBucatarie01,
+        staBucatarie02,
+        staBucatarie03,
+        staBucatarie04,
+        staBucatarie05,
+        staBucatarie06,
+        staBucatarie07,
+        staBucatarie08,
+        staBucatarie09,
+        staBucatarie10,
+        staBucatarie11,
+      ),
+    ],
+  },
   /* Bulevardul Moscovei (fost „Strada", redenumit 2026-11-09 la cererea clientului) — selecția clientului pentru site (folderul „Str. Moscovei
      Site", 2026-10-30): 39 de fișiere, unul dublură („DSC_5313 (1)"), deci 38
      de cadre, toate păstrate. Clientul a mai urcat poze după prima descărcare
