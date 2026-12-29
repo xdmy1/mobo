@@ -190,6 +190,26 @@ import mrBucatarie02 from "@/assets/proiecte/str-moara-rosie/bucatarie-02.jpg";
 import mrBucatarie03 from "@/assets/proiecte/str-moara-rosie/bucatarie-03.jpg";
 import mrBucatarie04 from "@/assets/proiecte/str-moara-rosie/bucatarie-04.jpg";
 import mrBucatarie05 from "@/assets/proiecte/str-moara-rosie/bucatarie-05.jpg";
+import ialvCover from "@/assets/proiecte/ialoveni/cover.jpg";
+import ialvBucatarie01 from "@/assets/proiecte/ialoveni/bucatarie-01.jpg";
+import ialvBucatarie02 from "@/assets/proiecte/ialoveni/bucatarie-02.jpg";
+import ialvBucatarie03 from "@/assets/proiecte/ialoveni/bucatarie-03.jpg";
+import ialvBucatarie04 from "@/assets/proiecte/ialoveni/bucatarie-04.jpg";
+import ialvBucatarie05 from "@/assets/proiecte/ialoveni/bucatarie-05.jpg";
+import ialvBucatarie06 from "@/assets/proiecte/ialoveni/bucatarie-06.jpg";
+import ialvBucatarie07 from "@/assets/proiecte/ialoveni/bucatarie-07.jpg";
+import ialvBucatarie08 from "@/assets/proiecte/ialoveni/bucatarie-08.jpg";
+import ialvLiving01 from "@/assets/proiecte/ialoveni/living-01.jpg";
+import ialvLiving02 from "@/assets/proiecte/ialoveni/living-02.jpg";
+import ialvDormitor01 from "@/assets/proiecte/ialoveni/dormitor-01.jpg";
+import ialvDormitor02 from "@/assets/proiecte/ialoveni/dormitor-02.jpg";
+import ialvDormitorDoi01 from "@/assets/proiecte/ialoveni/dormitor-doi-01.jpg";
+import ialvDormitorDoi02 from "@/assets/proiecte/ialoveni/dormitor-doi-02.jpg";
+import ialvDormitorDoi03 from "@/assets/proiecte/ialoveni/dormitor-doi-03.jpg";
+import ialvDormitorDoi04 from "@/assets/proiecte/ialoveni/dormitor-doi-04.jpg";
+import ialvBaie01 from "@/assets/proiecte/ialoveni/baie-01.jpg";
+import ialvBaie02 from "@/assets/proiecte/ialoveni/baie-02.jpg";
+import ialvScara01 from "@/assets/proiecte/ialoveni/scara-01.jpg";
 import mcbBucatarie01 from "@/assets/proiecte/bd-mircea-cel-batran/bucatarie-01.jpg";
 import mcbBucatarie02 from "@/assets/proiecte/bd-mircea-cel-batran/bucatarie-02.jpg";
 import mcbBucatarie03 from "@/assets/proiecte/bd-mircea-cel-batran/bucatarie-03.jpg";
@@ -679,6 +699,27 @@ function spatiu(key: SpaceKey, ...images: StaticImageData[]): ProjectSpaceData {
 }
 
 export const PROJECTS: Project[] = [
+  /* Ialoveni — selecția clientului pentru site (folderul „Ialoveni", primit
+     2026-12-29): 19 cadre, toate păstrate. ALTĂ locuință decât „Strada Ialoveni"
+     (str-ialoveni, barul din stejar afumat): aici e o casă cu bucătărie bej în L.
+     Cadrele din același unghi nu stau una lângă alta (9304 și 9305 dinspre
+     masă, 9266 și 9346 din față). Coperta e cadrul ales de client, DSC_9304:
+     cadru LANDSCAPE, deci cover.jpg e un decupaj 3:4 din originalul de 4242px
+     (de la 1900px spre dreapta: bucătăria întreagă, masa și florile). */
+  {
+    slug: "ialoveni",
+    photoCount: 19,
+    href: "/proiecte/ialoveni",
+    cover: ialvCover,
+    spaces: [
+      spatiu("bucatarie-dining", ialvBucatarie01, ialvBucatarie02, ialvBucatarie03, ialvBucatarie04, ialvBucatarie05, ialvBucatarie06, ialvBucatarie07, ialvBucatarie08),
+      spatiu("living", ialvLiving01, ialvLiving02),
+      spatiu("dormitor", ialvDormitor01, ialvDormitor02),
+      spatiu("dormitor-doi", ialvDormitorDoi01, ialvDormitorDoi02, ialvDormitorDoi03, ialvDormitorDoi04),
+      spatiu("baie", ialvBaie01, ialvBaie02),
+      spatiu("scara", ialvScara01),
+    ],
+  },
   /* Bulevardul Mircea cel Bătrân — selecția clientului pentru site (folderul
      „Mircea cel Batran", primit 2026-11-30): 7 cadre, toate păstrate. Doar
      bucătăria: fronturi bej mate în L, perete și blat cu model de marmură,

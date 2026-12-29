@@ -143,6 +143,8 @@ export const contentRo = {
   "process.09.description": "Bucură-te de 5 ani garanție pentru toate produsele. Ne asigurăm că mobilierul tău va rezista testului timpului.",
   "process.09.title": "Garanție",
 
+  "project.ialoveni.blurb": "Bucătărie bej mat în L, cu dulapuri crem până în tavan și profile negre, deschisă spre zona de masă și living.",
+  "project.ialoveni.title": "Ialoveni",
   "project.bd-mircea-cel-batran.blurb": "Bucătărie în L cu fronturi bej mate, blat și perete cu model de marmură și coloane antracit cu o vitrină luminată.",
   "project.bd-mircea-cel-batran.title": "Bulevardul Mircea cel Bătrân",
   "project.stauceni.blurb": "Bucătărie verde-salvie cu dulapuri din lemn închis, perete cu model de marmură și o vitrină înaltă din sticlă pentru pahare.",
